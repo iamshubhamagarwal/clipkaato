@@ -1,10 +1,8 @@
 node_modules/
-frontend/dist/
-backend/.venv/
-backend/downloads/
-backend/data/
-data/
+dist/
 .env
-__pycache__/
-.pytest_cache/
-*.pyc
+.vercel/
+# Left over from the old layout
+/frontend/
+/backend/
+/data/
